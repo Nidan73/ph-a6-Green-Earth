@@ -1,10 +1,5 @@
 # Green Earth
 
-## Private Repository: https://classroom.github.com/a/nVZrg5R9
-
-## Alternative Private Repository: https://classroom.github.com/a/KCGI14ST
-
-## Alternative Private Repository: https://classroom.github.com/a/JMuIYqgK
 
 ---
 
@@ -153,7 +148,6 @@ Display in a 3-column card layout.
 
 ## 🔗 Submission
 
-- **Live Link :** https://github.com/programming-hero-web-course2/b12-green-eaarth-Nidan73
-- **GitHub Private Repository:** https://unique-kelpie-69fee2.netlify.app/
+- **Live Link :** https://unique-kelpie-69fee2.netlify.app/
 
----
+
